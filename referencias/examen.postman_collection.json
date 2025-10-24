@@ -1,0 +1,570 @@
+{
+	"info": {
+		"_postman_id": "46665b19-9405-4d44-b382-eb9cb1d24cee",
+		"name": "Probar WebApis Spartane Copy",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "3489361"
+	},
+	"item": [
+		{
+			"name": "Obtener Token",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "grant_type",
+							"value": "password",
+							"type": "text"
+						},
+						{
+							"key": "username",
+							"value": "admin",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "admin",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://108.60.201.12/WebApiLicitacionesCaasim/oauth/token?",
+					"protocol": "http",
+					"host": [
+						"108",
+						"60",
+						"201",
+						"12"
+					],
+					"path": [
+						"WebApiLicitacionesCaasim",
+						"oauth",
+						"token"
+					],
+					"query": [
+						{
+							"key": "",
+							"value": null
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Obtener Token",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "grant_type",
+									"value": "password",
+									"type": "text"
+								},
+								{
+									"key": "username",
+									"value": "admin",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "admin",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://108.60.201.12/WebApiLicitacionesCaasim/oauth/token?",
+							"protocol": "http",
+							"host": [
+								"108",
+								"60",
+								"201",
+								"12"
+							],
+							"path": [
+								"WebApiLicitacionesCaasim",
+								"oauth",
+								"token"
+							],
+							"query": [
+								{
+									"key": "",
+									"value": null
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Cache-Control",
+							"value": "no-cache"
+						},
+						{
+							"key": "Pragma",
+							"value": "no-cache"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json;charset=UTF-8"
+						},
+						{
+							"key": "Expires",
+							"value": "-1"
+						},
+						{
+							"key": "Server",
+							"value": "Microsoft-IIS/10.0"
+						},
+						{
+							"key": "X-Powered-By",
+							"value": "ASP.NET"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Control-Allow-Headers",
+							"value": "Content-Type, Authorization, Accept"
+						},
+						{
+							"key": "Access-Control-Allow-Methods",
+							"value": "GET, POST, PUT, DELETE, OPTIONS"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Date",
+							"value": "Wed, 22 Oct 2025 02:41:40 GMT"
+						},
+						{
+							"key": "Content-Length",
+							"value": "282"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"access_token\": \"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjU5ODIyIiwiYXVkIjoiNDE0ZTE5MjdhMzg4NGY2OGFiYzc5ZjcyODM4MzdmZDEiLCJleHAiOjE3NjExMDE1MDAsIm5iZiI6MTc2MTEwMDkwMH0.PAki7inPnkjl6w4HQJLylGc73uwZNTNfuYDGrsFELIk\",\n    \"token_type\": \"bearer\",\n    \"expires_in\": 599\n}"
+				}
+			]
+		},
+		{
+			"name": "ListaSelAll",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjU5ODIyIiwiYXVkIjoiNDE0ZTE5MjdhMzg4NGY2OGFiYzc5ZjcyODM4MzdmZDEiLCJleHAiOjE3NjExMDE1MDAsIm5iZiI6MTc2MTEwMDkwMH0.PAki7inPnkjl6w4HQJLylGc73uwZNTNfuYDGrsFELIk",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://108.60.201.12/WebApiLicitacionesCaasim/api/pedido/ListaSelAll?startRowIndex=1&maximumRows=10&Where=pedido.id_estado_pedido=1&OrderBy=pedido.id_pedido ASC",
+					"protocol": "http",
+					"host": [
+						"108",
+						"60",
+						"201",
+						"12"
+					],
+					"path": [
+						"WebApiLicitacionesCaasim",
+						"api",
+						"pedido",
+						"ListaSelAll"
+					],
+					"query": [
+						{
+							"key": "startRowIndex",
+							"value": "1"
+						},
+						{
+							"key": "maximumRows",
+							"value": "10"
+						},
+						{
+							"key": "Where",
+							"value": "pedido.id_estado_pedido=1"
+						},
+						{
+							"key": "OrderBy",
+							"value": "pedido.id_pedido ASC"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "ListaSelAll",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://108.60.201.12/WebApiLicitacionesCaasim/api/pedido/ListaSelAll?startRowIndex=1&maximumRows=10&Where=pedido.id_estado_pedido=1&OrderBy=pedido.id_pedido ASC",
+							"protocol": "http",
+							"host": [
+								"108",
+								"60",
+								"201",
+								"12"
+							],
+							"path": [
+								"WebApiLicitacionesCaasim",
+								"api",
+								"pedido",
+								"ListaSelAll"
+							],
+							"query": [
+								{
+									"key": "startRowIndex",
+									"value": "1"
+								},
+								{
+									"key": "maximumRows",
+									"value": "10"
+								},
+								{
+									"key": "Where",
+									"value": "pedido.id_estado_pedido=1"
+								},
+								{
+									"key": "OrderBy",
+									"value": "pedido.id_pedido ASC"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Cache-Control",
+							"value": "no-cache"
+						},
+						{
+							"key": "Pragma",
+							"value": "no-cache"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Expires",
+							"value": "-1"
+						},
+						{
+							"key": "Server",
+							"value": "Microsoft-IIS/10.0"
+						},
+						{
+							"key": "X-AspNet-Version",
+							"value": "4.0.30319"
+						},
+						{
+							"key": "X-Powered-By",
+							"value": "ASP.NET"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Control-Allow-Headers",
+							"value": "Content-Type, Authorization, Accept"
+						},
+						{
+							"key": "Access-Control-Allow-Methods",
+							"value": "GET, POST, PUT, DELETE, OPTIONS"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Date",
+							"value": "Wed, 22 Oct 2025 02:24:20 GMT"
+						},
+						{
+							"key": "Content-Length",
+							"value": "33810"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"pedidos\": [\n        {\n            \"id_pedido\": 2,\n            \"folio\": \"PRUEBA2\",\n            \"consecutivo_completo\": \"PRUEBA\",\n            \"id_tipo_documento_pedido\": 1,\n            \"id_tipo_pedido\": 1,\n            \"id_proveedor\": 1,\n            \"id_procedimiento_adquisicion\": 1,\n            \"fecha_pedido\": \"2025-10-17T00:00:00\",\n            \"numero_contrato\": \"PRUEBA\",\n            \"destinatario_factura\": \"PRUEBA\",\n            \"direccion_entrega\": \"PRUEBA\",\n            \"fecha_entrega\": \"2025-10-17T00:00:00\",\n            \"tiempo_entrega\": \"PRUEBA\",\n            \"persona_elaboro\": \"PRUEBA\",\n            \"persona_autorizo\": \"PRUEBA\",\n            \"iniciales\": \"PRUEBA\",\n            \"subtotal\": 100,\n            \"total_iva\": 100,\n            \"total_retenciones\": 100,\n            \"monto_total\": 100,\n            \"id_estado_pedido\": 1,\n            \"id_estado_surtido\": 1,\n            \"observaciones\": \"PRUEBA\",\n            \"fecha_registro\": \"2025-10-17T00:00:00\",\n            \"hora_registro\": \"08:00\",\n            \"id_usuario_registro\": 1,\n            \"fecha_modifica\": \"2025-10-17T00:00:00\",\n            \"hora_modifica\": \"08:00\",\n            \"id_usuario_modifica\": 1,\n            \"fecha_aprueba\": \"2025-10-17T00:00:00\",\n            \"hora_aprueba\": \"08:00\",\n            \"id_usuario_aprueba\": 1,\n            \"id_archivo_firma\": null,\n            \"id_tipo_documento_pedido_cat_tipo_documento_pedido\": {\n                \"id_tipo_documento_pedido\": 1,\n                \"descripcion\": \"Orden de Compra\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_tipo_pedido_cat_tipo_pedido\": {\n                \"id_tipo_pedido\": 1,\n                \"descripcion\": \"Normal\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_proveedor_cat_proveedor\": {\n                \"id_proveedor\": 1,\n                \"razon_social\": \"COMPUTADORAS Y TECNOLOGIA DEL NORTE SA DE CV\",\n                \"rfc\": null,\n                \"tipo_persona\": null,\n                \"nombre_contacto\": null,\n                \"correo_electronico\": null,\n                \"telefono\": null,\n                \"direccion\": null,\n                \"activo\": null,\n                \"fecha_registro\": null,\n                \"id_usuario_registro\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_procedimiento_adquisicion_procedimiento_adquisicion\": {\n                \"id_procedimiento_adquisicion\": 1,\n                \"identificador\": \"001\",\n                \"prefijo\": null,\n                \"consecutivo\": null,\n                \"anio\": null,\n                \"descripcion\": null,\n                \"id_modalidad_compra\": null,\n                \"id_estado_procedimiento\": null,\n                \"monto_total\": null,\n                \"cantidad_requisiciones\": null,\n                \"cantidad_partidas\": null,\n                \"aplica_capitulo_3000\": null,\n                \"indicaciones_especiales\": null,\n                \"observaciones\": null,\n                \"fecha_creacion\": null,\n                \"fecha_validacion\": null,\n                \"fecha_asignacion\": null,\n                \"hora_asignacion\": null,\n                \"id_usuario_responsable\": null,\n                \"fecha_registro\": null,\n                \"hora_registro\": null,\n                \"id_usuario_registro\": null,\n                \"fecha_modifica\": null,\n                \"hora_modifica\": null,\n                \"id_usuario_modifica\": null,\n                \"id_modalidad_compra_cat_modalidad_compra\": null,\n                \"id_estado_procedimiento_cat_estado_procedimiento\": null,\n                \"id_usuario_responsable_Spartan_User\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"id_usuario_modifica_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_estado_pedido_cat_estado_pedido\": {\n                \"id_estado_pedido\": 1,\n                \"descripcion\": \"Borrador\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_estado_surtido_cat_estado_surtido\": {\n                \"id_estado_surtido\": 1,\n                \"descripcion\": \"Completo\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_registro_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_modifica_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_aprueba_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_archivo_firma_Spartane_File\": null,\n            \"Id\": 0\n        },\n        {\n            \"id_pedido\": 3,\n            \"folio\": \"PRUEBA\",\n            \"consecutivo_completo\": \"PRUEBA\",\n            \"id_tipo_documento_pedido\": 1,\n            \"id_tipo_pedido\": 1,\n            \"id_proveedor\": 1,\n            \"id_procedimiento_adquisicion\": 1,\n            \"fecha_pedido\": \"2025-10-17T00:00:00\",\n            \"numero_contrato\": \"PRUEBA\",\n            \"destinatario_factura\": \"PRUEBA\",\n            \"direccion_entrega\": \"PRUEBA\",\n            \"fecha_entrega\": \"2025-10-17T00:00:00\",\n            \"tiempo_entrega\": \"PRUEBA\",\n            \"persona_elaboro\": \"PRUEBA\",\n            \"persona_autorizo\": \"PRUEBA\",\n            \"iniciales\": \"PRUEBA\",\n            \"subtotal\": 100,\n            \"total_iva\": 100,\n            \"total_retenciones\": 100,\n            \"monto_total\": 100,\n            \"id_estado_pedido\": 1,\n            \"id_estado_surtido\": 1,\n            \"observaciones\": \"PRUEBA\",\n            \"fecha_registro\": \"2025-10-17T00:00:00\",\n            \"hora_registro\": \"08:00\",\n            \"id_usuario_registro\": 1,\n            \"fecha_modifica\": \"2025-10-17T00:00:00\",\n            \"hora_modifica\": \"08:00\",\n            \"id_usuario_modifica\": 1,\n            \"fecha_aprueba\": \"2025-10-17T00:00:00\",\n            \"hora_aprueba\": \"08:00\",\n            \"id_usuario_aprueba\": 1,\n            \"id_archivo_firma\": null,\n            \"id_tipo_documento_pedido_cat_tipo_documento_pedido\": {\n                \"id_tipo_documento_pedido\": 1,\n                \"descripcion\": \"Orden de Compra\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_tipo_pedido_cat_tipo_pedido\": {\n                \"id_tipo_pedido\": 1,\n                \"descripcion\": \"Normal\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_proveedor_cat_proveedor\": {\n                \"id_proveedor\": 1,\n                \"razon_social\": \"COMPUTADORAS Y TECNOLOGIA DEL NORTE SA DE CV\",\n                \"rfc\": null,\n                \"tipo_persona\": null,\n                \"nombre_contacto\": null,\n                \"correo_electronico\": null,\n                \"telefono\": null,\n                \"direccion\": null,\n                \"activo\": null,\n                \"fecha_registro\": null,\n                \"id_usuario_registro\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_procedimiento_adquisicion_procedimiento_adquisicion\": {\n                \"id_procedimiento_adquisicion\": 1,\n                \"identificador\": \"001\",\n                \"prefijo\": null,\n                \"consecutivo\": null,\n                \"anio\": null,\n                \"descripcion\": null,\n                \"id_modalidad_compra\": null,\n                \"id_estado_procedimiento\": null,\n                \"monto_total\": null,\n                \"cantidad_requisiciones\": null,\n                \"cantidad_partidas\": null,\n                \"aplica_capitulo_3000\": null,\n                \"indicaciones_especiales\": null,\n                \"observaciones\": null,\n                \"fecha_creacion\": null,\n                \"fecha_validacion\": null,\n                \"fecha_asignacion\": null,\n                \"hora_asignacion\": null,\n                \"id_usuario_responsable\": null,\n                \"fecha_registro\": null,\n                \"hora_registro\": null,\n                \"id_usuario_registro\": null,\n                \"fecha_modifica\": null,\n                \"hora_modifica\": null,\n                \"id_usuario_modifica\": null,\n                \"id_modalidad_compra_cat_modalidad_compra\": null,\n                \"id_estado_procedimiento_cat_estado_procedimiento\": null,\n                \"id_usuario_responsable_Spartan_User\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"id_usuario_modifica_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_estado_pedido_cat_estado_pedido\": {\n                \"id_estado_pedido\": 1,\n                \"descripcion\": \"Borrador\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_estado_surtido_cat_estado_surtido\": {\n                \"id_estado_surtido\": 1,\n                \"descripcion\": \"Completo\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_registro_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_modifica_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_aprueba_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_archivo_firma_Spartane_File\": null,\n            \"Id\": 0\n        },\n        {\n            \"id_pedido\": 4,\n            \"folio\": \"PRUEBA\",\n            \"consecutivo_completo\": \"PRUEBA\",\n            \"id_tipo_documento_pedido\": 1,\n            \"id_tipo_pedido\": 1,\n            \"id_proveedor\": 1,\n            \"id_procedimiento_adquisicion\": 1,\n            \"fecha_pedido\": \"2025-10-17T00:00:00\",\n            \"numero_contrato\": \"PRUEBA\",\n            \"destinatario_factura\": \"PRUEBA\",\n            \"direccion_entrega\": \"PRUEBA\",\n            \"fecha_entrega\": \"2025-10-17T00:00:00\",\n            \"tiempo_entrega\": \"PRUEBA\",\n            \"persona_elaboro\": \"PRUEBA\",\n            \"persona_autorizo\": \"PRUEBA\",\n            \"iniciales\": \"PRUEBA\",\n            \"subtotal\": 100,\n            \"total_iva\": 100,\n            \"total_retenciones\": 100,\n            \"monto_total\": 100,\n            \"id_estado_pedido\": 1,\n            \"id_estado_surtido\": 1,\n            \"observaciones\": \"PRUEBA\",\n            \"fecha_registro\": \"2025-10-17T00:00:00\",\n            \"hora_registro\": \"08:00\",\n            \"id_usuario_registro\": 1,\n            \"fecha_modifica\": \"2025-10-17T00:00:00\",\n            \"hora_modifica\": \"08:00\",\n            \"id_usuario_modifica\": 1,\n            \"fecha_aprueba\": \"2025-10-17T00:00:00\",\n            \"hora_aprueba\": \"08:00\",\n            \"id_usuario_aprueba\": 1,\n            \"id_archivo_firma\": null,\n            \"id_tipo_documento_pedido_cat_tipo_documento_pedido\": {\n                \"id_tipo_documento_pedido\": 1,\n                \"descripcion\": \"Orden de Compra\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_tipo_pedido_cat_tipo_pedido\": {\n                \"id_tipo_pedido\": 1,\n                \"descripcion\": \"Normal\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_proveedor_cat_proveedor\": {\n                \"id_proveedor\": 1,\n                \"razon_social\": \"COMPUTADORAS Y TECNOLOGIA DEL NORTE SA DE CV\",\n                \"rfc\": null,\n                \"tipo_persona\": null,\n                \"nombre_contacto\": null,\n                \"correo_electronico\": null,\n                \"telefono\": null,\n                \"direccion\": null,\n                \"activo\": null,\n                \"fecha_registro\": null,\n                \"id_usuario_registro\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_procedimiento_adquisicion_procedimiento_adquisicion\": {\n                \"id_procedimiento_adquisicion\": 1,\n                \"identificador\": \"001\",\n                \"prefijo\": null,\n                \"consecutivo\": null,\n                \"anio\": null,\n                \"descripcion\": null,\n                \"id_modalidad_compra\": null,\n                \"id_estado_procedimiento\": null,\n                \"monto_total\": null,\n                \"cantidad_requisiciones\": null,\n                \"cantidad_partidas\": null,\n                \"aplica_capitulo_3000\": null,\n                \"indicaciones_especiales\": null,\n                \"observaciones\": null,\n                \"fecha_creacion\": null,\n                \"fecha_validacion\": null,\n                \"fecha_asignacion\": null,\n                \"hora_asignacion\": null,\n                \"id_usuario_responsable\": null,\n                \"fecha_registro\": null,\n                \"hora_registro\": null,\n                \"id_usuario_registro\": null,\n                \"fecha_modifica\": null,\n                \"hora_modifica\": null,\n                \"id_usuario_modifica\": null,\n                \"id_modalidad_compra_cat_modalidad_compra\": null,\n                \"id_estado_procedimiento_cat_estado_procedimiento\": null,\n                \"id_usuario_responsable_Spartan_User\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"id_usuario_modifica_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_estado_pedido_cat_estado_pedido\": {\n                \"id_estado_pedido\": 1,\n                \"descripcion\": \"Borrador\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_estado_surtido_cat_estado_surtido\": {\n                \"id_estado_surtido\": 1,\n                \"descripcion\": \"Completo\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_registro_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_modifica_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_aprueba_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_archivo_firma_Spartane_File\": null,\n            \"Id\": 0\n        },\n        {\n            \"id_pedido\": 5,\n            \"folio\": \"PRUEBA\",\n            \"consecutivo_completo\": \"PRUEBA\",\n            \"id_tipo_documento_pedido\": 1,\n            \"id_tipo_pedido\": 1,\n            \"id_proveedor\": 1,\n            \"id_procedimiento_adquisicion\": 1,\n            \"fecha_pedido\": \"2025-10-17T00:00:00\",\n            \"numero_contrato\": \"PRUEBA\",\n            \"destinatario_factura\": \"PRUEBA\",\n            \"direccion_entrega\": \"PRUEBA\",\n            \"fecha_entrega\": \"2025-10-17T00:00:00\",\n            \"tiempo_entrega\": \"PRUEBA\",\n            \"persona_elaboro\": \"PRUEBA\",\n            \"persona_autorizo\": \"PRUEBA\",\n            \"iniciales\": \"PRUEBA\",\n            \"subtotal\": 100,\n            \"total_iva\": 100,\n            \"total_retenciones\": 100,\n            \"monto_total\": 100,\n            \"id_estado_pedido\": 1,\n            \"id_estado_surtido\": 1,\n            \"observaciones\": \"PRUEBA\",\n            \"fecha_registro\": \"2025-10-17T00:00:00\",\n            \"hora_registro\": \"08:00\",\n            \"id_usuario_registro\": 1,\n            \"fecha_modifica\": \"2025-10-17T00:00:00\",\n            \"hora_modifica\": \"08:00\",\n            \"id_usuario_modifica\": 1,\n            \"fecha_aprueba\": \"2025-10-17T00:00:00\",\n            \"hora_aprueba\": \"08:00\",\n            \"id_usuario_aprueba\": 1,\n            \"id_archivo_firma\": null,\n            \"id_tipo_documento_pedido_cat_tipo_documento_pedido\": {\n                \"id_tipo_documento_pedido\": 1,\n                \"descripcion\": \"Orden de Compra\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_tipo_pedido_cat_tipo_pedido\": {\n                \"id_tipo_pedido\": 1,\n                \"descripcion\": \"Normal\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_proveedor_cat_proveedor\": {\n                \"id_proveedor\": 1,\n                \"razon_social\": \"COMPUTADORAS Y TECNOLOGIA DEL NORTE SA DE CV\",\n                \"rfc\": null,\n                \"tipo_persona\": null,\n                \"nombre_contacto\": null,\n                \"correo_electronico\": null,\n                \"telefono\": null,\n                \"direccion\": null,\n                \"activo\": null,\n                \"fecha_registro\": null,\n                \"id_usuario_registro\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_procedimiento_adquisicion_procedimiento_adquisicion\": {\n                \"id_procedimiento_adquisicion\": 1,\n                \"identificador\": \"001\",\n                \"prefijo\": null,\n                \"consecutivo\": null,\n                \"anio\": null,\n                \"descripcion\": null,\n                \"id_modalidad_compra\": null,\n                \"id_estado_procedimiento\": null,\n                \"monto_total\": null,\n                \"cantidad_requisiciones\": null,\n                \"cantidad_partidas\": null,\n                \"aplica_capitulo_3000\": null,\n                \"indicaciones_especiales\": null,\n                \"observaciones\": null,\n                \"fecha_creacion\": null,\n                \"fecha_validacion\": null,\n                \"fecha_asignacion\": null,\n                \"hora_asignacion\": null,\n                \"id_usuario_responsable\": null,\n                \"fecha_registro\": null,\n                \"hora_registro\": null,\n                \"id_usuario_registro\": null,\n                \"fecha_modifica\": null,\n                \"hora_modifica\": null,\n                \"id_usuario_modifica\": null,\n                \"id_modalidad_compra_cat_modalidad_compra\": null,\n                \"id_estado_procedimiento_cat_estado_procedimiento\": null,\n                \"id_usuario_responsable_Spartan_User\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"id_usuario_modifica_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_estado_pedido_cat_estado_pedido\": {\n                \"id_estado_pedido\": 1,\n                \"descripcion\": \"Borrador\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_estado_surtido_cat_estado_surtido\": {\n                \"id_estado_surtido\": 1,\n                \"descripcion\": \"Completo\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_registro_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_modifica_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_aprueba_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_archivo_firma_Spartane_File\": null,\n            \"Id\": 0\n        },\n        {\n            \"id_pedido\": 6,\n            \"folio\": \"PRUEBA\",\n            \"consecutivo_completo\": \"PRUEBA\",\n            \"id_tipo_documento_pedido\": 1,\n            \"id_tipo_pedido\": 1,\n            \"id_proveedor\": 1,\n            \"id_procedimiento_adquisicion\": 1,\n            \"fecha_pedido\": \"2025-10-17T00:00:00\",\n            \"numero_contrato\": \"PRUEBA\",\n            \"destinatario_factura\": \"PRUEBA\",\n            \"direccion_entrega\": \"PRUEBA\",\n            \"fecha_entrega\": \"2025-10-17T00:00:00\",\n            \"tiempo_entrega\": \"PRUEBA\",\n            \"persona_elaboro\": \"PRUEBA\",\n            \"persona_autorizo\": \"PRUEBA\",\n            \"iniciales\": \"PRUEBA\",\n            \"subtotal\": 100,\n            \"total_iva\": 100,\n            \"total_retenciones\": 100,\n            \"monto_total\": 100,\n            \"id_estado_pedido\": 1,\n            \"id_estado_surtido\": 1,\n            \"observaciones\": \"PRUEBA\",\n            \"fecha_registro\": \"2025-10-17T00:00:00\",\n            \"hora_registro\": \"08:00\",\n            \"id_usuario_registro\": 1,\n            \"fecha_modifica\": \"2025-10-17T00:00:00\",\n            \"hora_modifica\": \"08:00\",\n            \"id_usuario_modifica\": 1,\n            \"fecha_aprueba\": \"2025-10-17T00:00:00\",\n            \"hora_aprueba\": \"08:00\",\n            \"id_usuario_aprueba\": 1,\n            \"id_archivo_firma\": null,\n            \"id_tipo_documento_pedido_cat_tipo_documento_pedido\": {\n                \"id_tipo_documento_pedido\": 1,\n                \"descripcion\": \"Orden de Compra\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_tipo_pedido_cat_tipo_pedido\": {\n                \"id_tipo_pedido\": 1,\n                \"descripcion\": \"Normal\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_proveedor_cat_proveedor\": {\n                \"id_proveedor\": 1,\n                \"razon_social\": \"COMPUTADORAS Y TECNOLOGIA DEL NORTE SA DE CV\",\n                \"rfc\": null,\n                \"tipo_persona\": null,\n                \"nombre_contacto\": null,\n                \"correo_electronico\": null,\n                \"telefono\": null,\n                \"direccion\": null,\n                \"activo\": null,\n                \"fecha_registro\": null,\n                \"id_usuario_registro\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_procedimiento_adquisicion_procedimiento_adquisicion\": {\n                \"id_procedimiento_adquisicion\": 1,\n                \"identificador\": \"001\",\n                \"prefijo\": null,\n                \"consecutivo\": null,\n                \"anio\": null,\n                \"descripcion\": null,\n                \"id_modalidad_compra\": null,\n                \"id_estado_procedimiento\": null,\n                \"monto_total\": null,\n                \"cantidad_requisiciones\": null,\n                \"cantidad_partidas\": null,\n                \"aplica_capitulo_3000\": null,\n                \"indicaciones_especiales\": null,\n                \"observaciones\": null,\n                \"fecha_creacion\": null,\n                \"fecha_validacion\": null,\n                \"fecha_asignacion\": null,\n                \"hora_asignacion\": null,\n                \"id_usuario_responsable\": null,\n                \"fecha_registro\": null,\n                \"hora_registro\": null,\n                \"id_usuario_registro\": null,\n                \"fecha_modifica\": null,\n                \"hora_modifica\": null,\n                \"id_usuario_modifica\": null,\n                \"id_modalidad_compra_cat_modalidad_compra\": null,\n                \"id_estado_procedimiento_cat_estado_procedimiento\": null,\n                \"id_usuario_responsable_Spartan_User\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"id_usuario_modifica_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_estado_pedido_cat_estado_pedido\": {\n                \"id_estado_pedido\": 1,\n                \"descripcion\": \"Borrador\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_estado_surtido_cat_estado_surtido\": {\n                \"id_estado_surtido\": 1,\n                \"descripcion\": \"Completo\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_registro_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_modifica_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_aprueba_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_archivo_firma_Spartane_File\": null,\n            \"Id\": 0\n        },\n        {\n            \"id_pedido\": 7,\n            \"folio\": \"PRUEBA\",\n            \"consecutivo_completo\": \"PRUEBA\",\n            \"id_tipo_documento_pedido\": 1,\n            \"id_tipo_pedido\": 1,\n            \"id_proveedor\": 1,\n            \"id_procedimiento_adquisicion\": 1,\n            \"fecha_pedido\": \"2025-10-17T00:00:00\",\n            \"numero_contrato\": \"PRUEBA\",\n            \"destinatario_factura\": \"PRUEBA\",\n            \"direccion_entrega\": \"PRUEBA\",\n            \"fecha_entrega\": \"2025-10-17T00:00:00\",\n            \"tiempo_entrega\": \"PRUEBA\",\n            \"persona_elaboro\": \"PRUEBA\",\n            \"persona_autorizo\": \"PRUEBA\",\n            \"iniciales\": \"PRUEBA\",\n            \"subtotal\": 100,\n            \"total_iva\": 100,\n            \"total_retenciones\": 100,\n            \"monto_total\": 100,\n            \"id_estado_pedido\": 1,\n            \"id_estado_surtido\": 1,\n            \"observaciones\": \"PRUEBA\",\n            \"fecha_registro\": \"2025-10-17T00:00:00\",\n            \"hora_registro\": \"08:00\",\n            \"id_usuario_registro\": 1,\n            \"fecha_modifica\": \"2025-10-17T00:00:00\",\n            \"hora_modifica\": \"08:00\",\n            \"id_usuario_modifica\": 1,\n            \"fecha_aprueba\": \"2025-10-17T00:00:00\",\n            \"hora_aprueba\": \"08:00\",\n            \"id_usuario_aprueba\": 1,\n            \"id_archivo_firma\": null,\n            \"id_tipo_documento_pedido_cat_tipo_documento_pedido\": {\n                \"id_tipo_documento_pedido\": 1,\n                \"descripcion\": \"Orden de Compra\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_tipo_pedido_cat_tipo_pedido\": {\n                \"id_tipo_pedido\": 1,\n                \"descripcion\": \"Normal\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_proveedor_cat_proveedor\": {\n                \"id_proveedor\": 1,\n                \"razon_social\": \"COMPUTADORAS Y TECNOLOGIA DEL NORTE SA DE CV\",\n                \"rfc\": null,\n                \"tipo_persona\": null,\n                \"nombre_contacto\": null,\n                \"correo_electronico\": null,\n                \"telefono\": null,\n                \"direccion\": null,\n                \"activo\": null,\n                \"fecha_registro\": null,\n                \"id_usuario_registro\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_procedimiento_adquisicion_procedimiento_adquisicion\": {\n                \"id_procedimiento_adquisicion\": 1,\n                \"identificador\": \"001\",\n                \"prefijo\": null,\n                \"consecutivo\": null,\n                \"anio\": null,\n                \"descripcion\": null,\n                \"id_modalidad_compra\": null,\n                \"id_estado_procedimiento\": null,\n                \"monto_total\": null,\n                \"cantidad_requisiciones\": null,\n                \"cantidad_partidas\": null,\n                \"aplica_capitulo_3000\": null,\n                \"indicaciones_especiales\": null,\n                \"observaciones\": null,\n                \"fecha_creacion\": null,\n                \"fecha_validacion\": null,\n                \"fecha_asignacion\": null,\n                \"hora_asignacion\": null,\n                \"id_usuario_responsable\": null,\n                \"fecha_registro\": null,\n                \"hora_registro\": null,\n                \"id_usuario_registro\": null,\n                \"fecha_modifica\": null,\n                \"hora_modifica\": null,\n                \"id_usuario_modifica\": null,\n                \"id_modalidad_compra_cat_modalidad_compra\": null,\n                \"id_estado_procedimiento_cat_estado_procedimiento\": null,\n                \"id_usuario_responsable_Spartan_User\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"id_usuario_modifica_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_estado_pedido_cat_estado_pedido\": {\n                \"id_estado_pedido\": 1,\n                \"descripcion\": \"Borrador\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_estado_surtido_cat_estado_surtido\": {\n                \"id_estado_surtido\": 1,\n                \"descripcion\": \"Completo\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_registro_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_modifica_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_aprueba_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_archivo_firma_Spartane_File\": null,\n            \"Id\": 0\n        },\n        {\n            \"id_pedido\": 8,\n            \"folio\": \"PRUEBA\",\n            \"consecutivo_completo\": \"PRUEBA\",\n            \"id_tipo_documento_pedido\": 1,\n            \"id_tipo_pedido\": 1,\n            \"id_proveedor\": 1,\n            \"id_procedimiento_adquisicion\": 1,\n            \"fecha_pedido\": \"2025-10-17T00:00:00\",\n            \"numero_contrato\": \"PRUEBA\",\n            \"destinatario_factura\": \"PRUEBA\",\n            \"direccion_entrega\": \"PRUEBA\",\n            \"fecha_entrega\": \"2025-10-17T00:00:00\",\n            \"tiempo_entrega\": \"PRUEBA\",\n            \"persona_elaboro\": \"PRUEBA\",\n            \"persona_autorizo\": \"PRUEBA\",\n            \"iniciales\": \"PRUEBA\",\n            \"subtotal\": 100,\n            \"total_iva\": 100,\n            \"total_retenciones\": 100,\n            \"monto_total\": 100,\n            \"id_estado_pedido\": 1,\n            \"id_estado_surtido\": 1,\n            \"observaciones\": \"PRUEBA\",\n            \"fecha_registro\": \"2025-10-17T00:00:00\",\n            \"hora_registro\": \"08:00\",\n            \"id_usuario_registro\": 1,\n            \"fecha_modifica\": \"2025-10-17T00:00:00\",\n            \"hora_modifica\": \"08:00\",\n            \"id_usuario_modifica\": 1,\n            \"fecha_aprueba\": \"2025-10-17T00:00:00\",\n            \"hora_aprueba\": \"08:00\",\n            \"id_usuario_aprueba\": 1,\n            \"id_archivo_firma\": null,\n            \"id_tipo_documento_pedido_cat_tipo_documento_pedido\": {\n                \"id_tipo_documento_pedido\": 1,\n                \"descripcion\": \"Orden de Compra\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_tipo_pedido_cat_tipo_pedido\": {\n                \"id_tipo_pedido\": 1,\n                \"descripcion\": \"Normal\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_proveedor_cat_proveedor\": {\n                \"id_proveedor\": 1,\n                \"razon_social\": \"COMPUTADORAS Y TECNOLOGIA DEL NORTE SA DE CV\",\n                \"rfc\": null,\n                \"tipo_persona\": null,\n                \"nombre_contacto\": null,\n                \"correo_electronico\": null,\n                \"telefono\": null,\n                \"direccion\": null,\n                \"activo\": null,\n                \"fecha_registro\": null,\n                \"id_usuario_registro\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_procedimiento_adquisicion_procedimiento_adquisicion\": {\n                \"id_procedimiento_adquisicion\": 1,\n                \"identificador\": \"001\",\n                \"prefijo\": null,\n                \"consecutivo\": null,\n                \"anio\": null,\n                \"descripcion\": null,\n                \"id_modalidad_compra\": null,\n                \"id_estado_procedimiento\": null,\n                \"monto_total\": null,\n                \"cantidad_requisiciones\": null,\n                \"cantidad_partidas\": null,\n                \"aplica_capitulo_3000\": null,\n                \"indicaciones_especiales\": null,\n                \"observaciones\": null,\n                \"fecha_creacion\": null,\n                \"fecha_validacion\": null,\n                \"fecha_asignacion\": null,\n                \"hora_asignacion\": null,\n                \"id_usuario_responsable\": null,\n                \"fecha_registro\": null,\n                \"hora_registro\": null,\n                \"id_usuario_registro\": null,\n                \"fecha_modifica\": null,\n                \"hora_modifica\": null,\n                \"id_usuario_modifica\": null,\n                \"id_modalidad_compra_cat_modalidad_compra\": null,\n                \"id_estado_procedimiento_cat_estado_procedimiento\": null,\n                \"id_usuario_responsable_Spartan_User\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"id_usuario_modifica_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_estado_pedido_cat_estado_pedido\": {\n                \"id_estado_pedido\": 1,\n                \"descripcion\": \"Borrador\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_estado_surtido_cat_estado_surtido\": {\n                \"id_estado_surtido\": 1,\n                \"descripcion\": \"Completo\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_registro_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_modifica_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_aprueba_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_archivo_firma_Spartane_File\": null,\n            \"Id\": 0\n        },\n        {\n            \"id_pedido\": 9,\n            \"folio\": \"PRUEBA\",\n            \"consecutivo_completo\": \"PRUEBA\",\n            \"id_tipo_documento_pedido\": 1,\n            \"id_tipo_pedido\": 1,\n            \"id_proveedor\": 1,\n            \"id_procedimiento_adquisicion\": 1,\n            \"fecha_pedido\": \"2025-10-17T00:00:00\",\n            \"numero_contrato\": \"PRUEBA\",\n            \"destinatario_factura\": \"PRUEBA\",\n            \"direccion_entrega\": \"PRUEBA\",\n            \"fecha_entrega\": \"2025-10-17T00:00:00\",\n            \"tiempo_entrega\": \"PRUEBA\",\n            \"persona_elaboro\": \"PRUEBA\",\n            \"persona_autorizo\": \"PRUEBA\",\n            \"iniciales\": \"PRUEBA\",\n            \"subtotal\": 100,\n            \"total_iva\": 100,\n            \"total_retenciones\": 100,\n            \"monto_total\": 100,\n            \"id_estado_pedido\": 1,\n            \"id_estado_surtido\": 1,\n            \"observaciones\": \"PRUEBA\",\n            \"fecha_registro\": \"2025-10-17T00:00:00\",\n            \"hora_registro\": \"08:00\",\n            \"id_usuario_registro\": 1,\n            \"fecha_modifica\": \"2025-10-17T00:00:00\",\n            \"hora_modifica\": \"08:00\",\n            \"id_usuario_modifica\": 1,\n            \"fecha_aprueba\": \"2025-10-17T00:00:00\",\n            \"hora_aprueba\": \"08:00\",\n            \"id_usuario_aprueba\": 1,\n            \"id_archivo_firma\": null,\n            \"id_tipo_documento_pedido_cat_tipo_documento_pedido\": {\n                \"id_tipo_documento_pedido\": 1,\n                \"descripcion\": \"Orden de Compra\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_tipo_pedido_cat_tipo_pedido\": {\n                \"id_tipo_pedido\": 1,\n                \"descripcion\": \"Normal\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_proveedor_cat_proveedor\": {\n                \"id_proveedor\": 1,\n                \"razon_social\": \"COMPUTADORAS Y TECNOLOGIA DEL NORTE SA DE CV\",\n                \"rfc\": null,\n                \"tipo_persona\": null,\n                \"nombre_contacto\": null,\n                \"correo_electronico\": null,\n                \"telefono\": null,\n                \"direccion\": null,\n                \"activo\": null,\n                \"fecha_registro\": null,\n                \"id_usuario_registro\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_procedimiento_adquisicion_procedimiento_adquisicion\": {\n                \"id_procedimiento_adquisicion\": 1,\n                \"identificador\": \"001\",\n                \"prefijo\": null,\n                \"consecutivo\": null,\n                \"anio\": null,\n                \"descripcion\": null,\n                \"id_modalidad_compra\": null,\n                \"id_estado_procedimiento\": null,\n                \"monto_total\": null,\n                \"cantidad_requisiciones\": null,\n                \"cantidad_partidas\": null,\n                \"aplica_capitulo_3000\": null,\n                \"indicaciones_especiales\": null,\n                \"observaciones\": null,\n                \"fecha_creacion\": null,\n                \"fecha_validacion\": null,\n                \"fecha_asignacion\": null,\n                \"hora_asignacion\": null,\n                \"id_usuario_responsable\": null,\n                \"fecha_registro\": null,\n                \"hora_registro\": null,\n                \"id_usuario_registro\": null,\n                \"fecha_modifica\": null,\n                \"hora_modifica\": null,\n                \"id_usuario_modifica\": null,\n                \"id_modalidad_compra_cat_modalidad_compra\": null,\n                \"id_estado_procedimiento_cat_estado_procedimiento\": null,\n                \"id_usuario_responsable_Spartan_User\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"id_usuario_modifica_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_estado_pedido_cat_estado_pedido\": {\n                \"id_estado_pedido\": 1,\n                \"descripcion\": \"Borrador\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_estado_surtido_cat_estado_surtido\": {\n                \"id_estado_surtido\": 1,\n                \"descripcion\": \"Completo\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_registro_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_modifica_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_aprueba_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_archivo_firma_Spartane_File\": null,\n            \"Id\": 0\n        },\n        {\n            \"id_pedido\": 10,\n            \"folio\": \"PRUEBA\",\n            \"consecutivo_completo\": \"PRUEBA\",\n            \"id_tipo_documento_pedido\": 1,\n            \"id_tipo_pedido\": 1,\n            \"id_proveedor\": 1,\n            \"id_procedimiento_adquisicion\": 1,\n            \"fecha_pedido\": \"2025-10-17T00:00:00\",\n            \"numero_contrato\": \"PRUEBA\",\n            \"destinatario_factura\": \"PRUEBA\",\n            \"direccion_entrega\": \"PRUEBA\",\n            \"fecha_entrega\": \"2025-10-17T00:00:00\",\n            \"tiempo_entrega\": \"PRUEBA\",\n            \"persona_elaboro\": \"PRUEBA\",\n            \"persona_autorizo\": \"PRUEBA\",\n            \"iniciales\": \"PRUEBA\",\n            \"subtotal\": 100,\n            \"total_iva\": 100,\n            \"total_retenciones\": 100,\n            \"monto_total\": 100,\n            \"id_estado_pedido\": 1,\n            \"id_estado_surtido\": 1,\n            \"observaciones\": \"PRUEBA\",\n            \"fecha_registro\": \"2025-10-17T00:00:00\",\n            \"hora_registro\": \"08:00\",\n            \"id_usuario_registro\": 1,\n            \"fecha_modifica\": \"2025-10-17T00:00:00\",\n            \"hora_modifica\": \"08:00\",\n            \"id_usuario_modifica\": 1,\n            \"fecha_aprueba\": \"2025-10-17T00:00:00\",\n            \"hora_aprueba\": \"08:00\",\n            \"id_usuario_aprueba\": 1,\n            \"id_archivo_firma\": null,\n            \"id_tipo_documento_pedido_cat_tipo_documento_pedido\": {\n                \"id_tipo_documento_pedido\": 1,\n                \"descripcion\": \"Orden de Compra\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_tipo_pedido_cat_tipo_pedido\": {\n                \"id_tipo_pedido\": 1,\n                \"descripcion\": \"Normal\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_proveedor_cat_proveedor\": {\n                \"id_proveedor\": 1,\n                \"razon_social\": \"COMPUTADORAS Y TECNOLOGIA DEL NORTE SA DE CV\",\n                \"rfc\": null,\n                \"tipo_persona\": null,\n                \"nombre_contacto\": null,\n                \"correo_electronico\": null,\n                \"telefono\": null,\n                \"direccion\": null,\n                \"activo\": null,\n                \"fecha_registro\": null,\n                \"id_usuario_registro\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_procedimiento_adquisicion_procedimiento_adquisicion\": {\n                \"id_procedimiento_adquisicion\": 1,\n                \"identificador\": \"001\",\n                \"prefijo\": null,\n                \"consecutivo\": null,\n                \"anio\": null,\n                \"descripcion\": null,\n                \"id_modalidad_compra\": null,\n                \"id_estado_procedimiento\": null,\n                \"monto_total\": null,\n                \"cantidad_requisiciones\": null,\n                \"cantidad_partidas\": null,\n                \"aplica_capitulo_3000\": null,\n                \"indicaciones_especiales\": null,\n                \"observaciones\": null,\n                \"fecha_creacion\": null,\n                \"fecha_validacion\": null,\n                \"fecha_asignacion\": null,\n                \"hora_asignacion\": null,\n                \"id_usuario_responsable\": null,\n                \"fecha_registro\": null,\n                \"hora_registro\": null,\n                \"id_usuario_registro\": null,\n                \"fecha_modifica\": null,\n                \"hora_modifica\": null,\n                \"id_usuario_modifica\": null,\n                \"id_modalidad_compra_cat_modalidad_compra\": null,\n                \"id_estado_procedimiento_cat_estado_procedimiento\": null,\n                \"id_usuario_responsable_Spartan_User\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"id_usuario_modifica_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_estado_pedido_cat_estado_pedido\": {\n                \"id_estado_pedido\": 1,\n                \"descripcion\": \"Borrador\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_estado_surtido_cat_estado_surtido\": {\n                \"id_estado_surtido\": 1,\n                \"descripcion\": \"Completo\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_registro_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_modifica_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_aprueba_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_archivo_firma_Spartane_File\": null,\n            \"Id\": 0\n        },\n        {\n            \"id_pedido\": 11,\n            \"folio\": \"PRUEBA\",\n            \"consecutivo_completo\": \"PRUEBA\",\n            \"id_tipo_documento_pedido\": 1,\n            \"id_tipo_pedido\": 1,\n            \"id_proveedor\": 1,\n            \"id_procedimiento_adquisicion\": 1,\n            \"fecha_pedido\": \"2025-10-17T00:00:00\",\n            \"numero_contrato\": \"PRUEBA\",\n            \"destinatario_factura\": \"PRUEBA\",\n            \"direccion_entrega\": \"PRUEBA\",\n            \"fecha_entrega\": \"2025-10-17T00:00:00\",\n            \"tiempo_entrega\": \"PRUEBA\",\n            \"persona_elaboro\": \"PRUEBA\",\n            \"persona_autorizo\": \"PRUEBA\",\n            \"iniciales\": \"PRUEBA\",\n            \"subtotal\": 100,\n            \"total_iva\": 100,\n            \"total_retenciones\": 100,\n            \"monto_total\": 100,\n            \"id_estado_pedido\": 1,\n            \"id_estado_surtido\": 1,\n            \"observaciones\": \"PRUEBA\",\n            \"fecha_registro\": \"2025-10-17T00:00:00\",\n            \"hora_registro\": \"08:00\",\n            \"id_usuario_registro\": 1,\n            \"fecha_modifica\": \"2025-10-17T00:00:00\",\n            \"hora_modifica\": \"08:00\",\n            \"id_usuario_modifica\": 1,\n            \"fecha_aprueba\": \"2025-10-17T00:00:00\",\n            \"hora_aprueba\": \"08:00\",\n            \"id_usuario_aprueba\": 1,\n            \"id_archivo_firma\": null,\n            \"id_tipo_documento_pedido_cat_tipo_documento_pedido\": {\n                \"id_tipo_documento_pedido\": 1,\n                \"descripcion\": \"Orden de Compra\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_tipo_pedido_cat_tipo_pedido\": {\n                \"id_tipo_pedido\": 1,\n                \"descripcion\": \"Normal\",\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_proveedor_cat_proveedor\": {\n                \"id_proveedor\": 1,\n                \"razon_social\": \"COMPUTADORAS Y TECNOLOGIA DEL NORTE SA DE CV\",\n                \"rfc\": null,\n                \"tipo_persona\": null,\n                \"nombre_contacto\": null,\n                \"correo_electronico\": null,\n                \"telefono\": null,\n                \"direccion\": null,\n                \"activo\": null,\n                \"fecha_registro\": null,\n                \"id_usuario_registro\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_procedimiento_adquisicion_procedimiento_adquisicion\": {\n                \"id_procedimiento_adquisicion\": 1,\n                \"identificador\": \"001\",\n                \"prefijo\": null,\n                \"consecutivo\": null,\n                \"anio\": null,\n                \"descripcion\": null,\n                \"id_modalidad_compra\": null,\n                \"id_estado_procedimiento\": null,\n                \"monto_total\": null,\n                \"cantidad_requisiciones\": null,\n                \"cantidad_partidas\": null,\n                \"aplica_capitulo_3000\": null,\n                \"indicaciones_especiales\": null,\n                \"observaciones\": null,\n                \"fecha_creacion\": null,\n                \"fecha_validacion\": null,\n                \"fecha_asignacion\": null,\n                \"hora_asignacion\": null,\n                \"id_usuario_responsable\": null,\n                \"fecha_registro\": null,\n                \"hora_registro\": null,\n                \"id_usuario_registro\": null,\n                \"fecha_modifica\": null,\n                \"hora_modifica\": null,\n                \"id_usuario_modifica\": null,\n                \"id_modalidad_compra_cat_modalidad_compra\": null,\n                \"id_estado_procedimiento_cat_estado_procedimiento\": null,\n                \"id_usuario_responsable_Spartan_User\": null,\n                \"id_usuario_registro_Spartan_User\": null,\n                \"id_usuario_modifica_Spartan_User\": null,\n                \"Id\": 0\n            },\n            \"id_estado_pedido_cat_estado_pedido\": {\n                \"id_estado_pedido\": 1,\n                \"descripcion\": \"Borrador\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_estado_surtido_cat_estado_surtido\": {\n                \"id_estado_surtido\": 1,\n                \"descripcion\": \"Completo\",\n                \"color_badge\": null,\n                \"activo\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_registro_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_modifica_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_usuario_aprueba_Spartan_User\": {\n                \"Id_User\": 1,\n                \"Name\": \"Administrador\",\n                \"Role\": null,\n                \"Image\": null,\n                \"Email\": null,\n                \"Status\": null,\n                \"Username\": null,\n                \"Password\": null,\n                \"Role_Spartan_User_Role\": null,\n                \"Image_Spartane_File\": null,\n                \"Status_Spartan_User_Status\": null,\n                \"Id\": 0\n            },\n            \"id_archivo_firma_Spartane_File\": null,\n            \"Id\": 0\n        }\n    ],\n    \"RowCount\": 24\n}"
+				}
+			]
+		},
+		{
+			"name": "Insert",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjU5ODIyIiwiYXVkIjoiNDE0ZTE5MjdhMzg4NGY2OGFiYzc5ZjcyODM4MzdmZDEiLCJleHAiOjE3NjA3MjQ5MTAsIm5iZiI6MTc2MDcyNDMxMH0.6Rjl26P_zvZ-sEil88ZFEyJbf_31QzHcHVUzCZD-3SQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\"folio\": \"PRUEBA\",\r\n\"consecutivo_completo\": \"PRUEBA\",\r\n\"id_tipo_documento_pedido\": 1,\r\n\"id_tipo_pedido\": 1,\r\n\"id_proveedor\": 1,\r\n\"id_procedimiento_adquisicion\": 1,\r\n\"fecha_pedido\": \"2025-10-17\",\r\n\"numero_contrato\": \"PRUEBA\",\r\n\"destinatario_factura\": \"PRUEBA\",\r\n\"direccion_entrega\": \"PRUEBA\",\r\n\"fecha_entrega\": \"2025-10-17\",\r\n\"tiempo_entrega\": \"PRUEBA\",\r\n\"persona_elaboro\": \"PRUEBA\",\r\n\"persona_autorizo\": \"PRUEBA\",\r\n\"iniciales\": \"PRUEBA\",\r\n\"subtotal\": 100,\r\n\"total_iva\": 100,\r\n\"total_retenciones\": 100,\r\n\"monto_total\": 100,\r\n\"id_estado_pedido\": 1,\r\n\"id_estado_surtido\": 1,\r\n\"observaciones\": \"PRUEBA\",\r\n\"fecha_registro\": \"2025-10-17\",\r\n\"hora_registro\": \"08:00\",\r\n\"id_usuario_registro\": 1,\r\n\"fecha_modifica\": \"2025-10-17\",\r\n\"hora_modifica\": \"08:00\",\r\n\"id_usuario_modifica\": 1,\r\n\"fecha_aprueba\": \"2025-10-17\",\r\n\"hora_aprueba\": \"08:00\",\r\n\"id_usuario_aprueba\": 1,\r\n\"id_archivo_firma\": null\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://108.60.201.12/WebApiLicitacionesCaasim/api/pedido/Post",
+					"protocol": "http",
+					"host": [
+						"108",
+						"60",
+						"201",
+						"12"
+					],
+					"path": [
+						"WebApiLicitacionesCaasim",
+						"api",
+						"pedido",
+						"Post"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjU5ODIyIiwiYXVkIjoiNDE0ZTE5MjdhMzg4NGY2OGFiYzc5ZjcyODM4MzdmZDEiLCJleHAiOjE3NjExMDE1MDAsIm5iZiI6MTc2MTEwMDkwMH0.PAki7inPnkjl6w4HQJLylGc73uwZNTNfuYDGrsFELIk",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://108.60.201.12/WebApiLicitacionesCaasim/api/pedido/Get?id=3",
+					"protocol": "http",
+					"host": [
+						"108",
+						"60",
+						"201",
+						"12"
+					],
+					"path": [
+						"WebApiLicitacionesCaasim",
+						"api",
+						"pedido",
+						"Get"
+					],
+					"query": [
+						{
+							"key": "id",
+							"value": "3"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Get",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://108.60.201.12/WebApiLicitacionesCaasim/api/pedido/Get?id=3",
+							"protocol": "http",
+							"host": [
+								"108",
+								"60",
+								"201",
+								"12"
+							],
+							"path": [
+								"WebApiLicitacionesCaasim",
+								"api",
+								"pedido",
+								"Get"
+							],
+							"query": [
+								{
+									"key": "id",
+									"value": "3"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Cache-Control",
+							"value": "no-cache"
+						},
+						{
+							"key": "Pragma",
+							"value": "no-cache"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Expires",
+							"value": "-1"
+						},
+						{
+							"key": "Server",
+							"value": "Microsoft-IIS/10.0"
+						},
+						{
+							"key": "X-AspNet-Version",
+							"value": "4.0.30319"
+						},
+						{
+							"key": "X-Powered-By",
+							"value": "ASP.NET"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Control-Allow-Headers",
+							"value": "Content-Type, Authorization, Accept"
+						},
+						{
+							"key": "Access-Control-Allow-Methods",
+							"value": "GET, POST, PUT, DELETE, OPTIONS"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Date",
+							"value": "Wed, 22 Oct 2025 02:42:50 GMT"
+						},
+						{
+							"key": "Content-Length",
+							"value": "1304"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"id_archivo_firma_Spartane_File\": null,\n    \"id_estado_pedido_cat_estado_pedido\": null,\n    \"id_estado_surtido_cat_estado_surtido\": null,\n    \"id_procedimiento_adquisicion_procedimiento_adquisicion\": null,\n    \"id_proveedor_cat_proveedor\": null,\n    \"id_tipo_documento_pedido_cat_tipo_documento_pedido\": null,\n    \"id_tipo_pedido_cat_tipo_pedido\": null,\n    \"id_usuario_aprueba_Spartan_User\": null,\n    \"id_usuario_modifica_Spartan_User\": null,\n    \"id_usuario_registro_Spartan_User\": null,\n    \"id_pedido\": 3,\n    \"folio\": \"PRUEBA\",\n    \"consecutivo_completo\": \"PRUEBA\",\n    \"id_tipo_documento_pedido\": 1,\n    \"id_tipo_pedido\": 1,\n    \"id_proveedor\": 1,\n    \"id_procedimiento_adquisicion\": 1,\n    \"fecha_pedido\": \"2025-10-17T00:00:00\",\n    \"numero_contrato\": \"PRUEBA\",\n    \"destinatario_factura\": \"PRUEBA\",\n    \"direccion_entrega\": \"PRUEBA\",\n    \"fecha_entrega\": \"2025-10-17T00:00:00\",\n    \"tiempo_entrega\": \"PRUEBA\",\n    \"persona_elaboro\": \"PRUEBA\",\n    \"persona_autorizo\": \"PRUEBA\",\n    \"iniciales\": \"PRUEBA\",\n    \"subtotal\": 100,\n    \"total_iva\": 100,\n    \"total_retenciones\": 100,\n    \"monto_total\": 100,\n    \"id_estado_pedido\": 1,\n    \"id_estado_surtido\": 1,\n    \"observaciones\": \"PRUEBA\",\n    \"fecha_registro\": \"2025-10-17T00:00:00\",\n    \"hora_registro\": \"08:00\",\n    \"id_usuario_registro\": 1,\n    \"fecha_modifica\": \"2025-10-17T00:00:00\",\n    \"hora_modifica\": \"08:00\",\n    \"id_usuario_modifica\": 1,\n    \"fecha_aprueba\": \"2025-10-17T00:00:00\",\n    \"hora_aprueba\": \"08:00\",\n    \"id_usuario_aprueba\": 1,\n    \"id_archivo_firma\": null,\n    \"Id\": 0\n}"
+				}
+			]
+		},
+		{
+			"name": "Update",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjU5ODIyIiwiYXVkIjoiNDE0ZTE5MjdhMzg4NGY2OGFiYzc5ZjcyODM4MzdmZDEiLCJleHAiOjE3NjA3MjQ5MTAsIm5iZiI6MTc2MDcyNDMxMH0.6Rjl26P_zvZ-sEil88ZFEyJbf_31QzHcHVUzCZD-3SQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\"id_pedido\": 2,\r\n\"folio\": \"PRUEBA\",\r\n\"consecutivo_completo\": \"PRUEBA\",\r\n\"id_tipo_documento_pedido\": 1,\r\n\"id_tipo_pedido\": 1,\r\n\"id_proveedor\": 1,\r\n\"id_procedimiento_adquisicion\": 1,\r\n\"fecha_pedido\": \"2025-10-17\",\r\n\"numero_contrato\": \"PRUEBA\",\r\n\"destinatario_factura\": \"PRUEBA\",\r\n\"direccion_entrega\": \"PRUEBA\",\r\n\"fecha_entrega\": \"2025-10-17\",\r\n\"tiempo_entrega\": \"PRUEBA\",\r\n\"persona_elaboro\": \"PRUEBA\",\r\n\"persona_autorizo\": \"PRUEBA\",\r\n\"iniciales\": \"PRUEBA\",\r\n\"subtotal\": 100,\r\n\"total_iva\": 100,\r\n\"total_retenciones\": 100,\r\n\"monto_total\": 100,\r\n\"id_estado_pedido\": 1,\r\n\"id_estado_surtido\": 1,\r\n\"observaciones\": \"PRUEBA\",\r\n\"fecha_registro\": \"2025-10-17\",\r\n\"hora_registro\": \"08:00\",\r\n\"id_usuario_registro\": 1,\r\n\"fecha_modifica\": \"2025-10-17\",\r\n\"hora_modifica\": \"08:00\",\r\n\"id_usuario_modifica\": 1,\r\n\"fecha_aprueba\": \"2025-10-17\",\r\n\"hora_aprueba\": \"08:00\",\r\n\"id_usuario_aprueba\": 1,\r\n\"id_archivo_firma\": null\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://108.60.201.12/WebApiLicitacionesCaasim/api/pedido/Put?Id=2",
+					"protocol": "http",
+					"host": [
+						"108",
+						"60",
+						"201",
+						"12"
+					],
+					"path": [
+						"WebApiLicitacionesCaasim",
+						"api",
+						"pedido",
+						"Put"
+					],
+					"query": [
+						{
+							"key": "Id",
+							"value": "2"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"auth": {
+		"type": "bearer",
+		"bearer": [
+			{
+				"key": "token",
+				"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjU5ODIyIiwiYXVkIjoiNDE0ZTE5MjdhMzg4NGY2OGFiYzc5ZjcyODM4MzdmZDEiLCJleHAiOjE2NzAyNjk5ODcsIm5iZiI6MTY3MDI2ODE4N30.7Enx20eWMElcYlgyOp8fLcZmvvd7KLEXwrxdypYn-JM",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	]
+}
